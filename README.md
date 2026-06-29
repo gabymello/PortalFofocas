@@ -101,3 +101,5 @@ PortalFofocas/
 ## Observações
 
 O sistema usa PDO com prepared statements, escape com `htmlspecialchars` na exibição dos dados e validações básicas nos formulários. Para publicar notícias é necessário estar logado; visitantes podem curtir e comentar.
+
+com carinho, Gabriely e Camille.
